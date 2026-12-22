@@ -26,12 +26,12 @@ The capture contained TCP traffic and packets with data. No packets with the SYN
 
 ### Selected TCP stream
 
-A packet carrying data was inspected. Its observed endpoint information was:
+A packet carrying data was inspected. Its observed endpoint information has been anonymized for public sharing:
 
 | Field | Observed value |
 |---|---|
-| Source IP | `192.168.1.104` |
-| Destination IP | `172.64.155.209` |
+| Source IP | `PRIVATE_IP` |
+| Destination IP | `REMOTE_IP` |
 | Source port | `64277` |
 | Destination port | `443` |
 | TCP stream index | `3` |
@@ -63,7 +63,7 @@ Application Data records carry encrypted application-layer content. Without the 
 
 The selected stream contains TCP traffic to destination port 443 and TLS Application Data records. The capture does not contain the stream's SYN packets, TLS handshake messages, FIN packets, or RST packets. Therefore, the beginning and end of the connection could not be verified, and the TLS session setup could not be reconstructed from this trace.
 
-These observations alone do not indicate malicious activity. The destination IP and port, by themselves, are not enough to identify the exact application or website involved.
+These observations alone do not indicate malicious activity. The anonymized endpoint values are placeholders; the original IP addresses are intentionally not published.
 
 ## Limitations
 
